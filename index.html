@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IshTop — AI bilan ish topish</title>
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+<nav>
+  <div class="logo">Ish<span>Top</span></div>
+  <div class="links"><a href="#vak">Vakansiyalar</a><a href="#kom">Kompaniyalar</a><a href="#ai">AI yordamchi</a></div>
+  <div id="auth"></div>
+</nav>
+<header class="hero">
+  <span class="pill">✨ Gemini AI bilan ishlaydi</span>
+  <h1>Sening <span class="grad" id="word">dasturchi</span><br>ishing shu yerda</h1>
+  <p>Telegram bot orqali bir daqiqada ro‘yxatdan o‘t, vakansiyaga ariza yubor va AI dan maslahat ol.</p>
+  <div class="search"><input id="q" placeholder="🔍  Kasb yoki shahar qidiring..."></div>
+  <div class="stats">
+    <div><b id="c1">0</b>vakansiya</div><div><b id="c2">0</b>kompaniya</div><div><b id="c3">0</b>nomzod</div>
+  </div>
+  <div class="float f1">💼</div><div class="float f2">🚀</div><div class="float f3">🎯</div>
+</header>
+<main>
+  <section id="vak">
+    <h2 class="rv">Ochiq <span class="grad">vakansiyalar</span></h2>
+    <div class="chips" id="cats"></div>
+    <div class="grid" id="jobs"></div>
+  </section>
+  <section id="kom" class="rv">
+    <h2>Top <span class="grad">kompaniyalar</span></h2>
+    <p class="sub">Kompaniyani bossangiz, uning vakansiyalari ko‘rinadi</p>
+    <div class="comp" id="comps"></div>
+  </section>
+  <section id="ai" class="rv">
+    <h2>AI <span class="grad">savol-javob</span></h2>
+    <p class="sub">Rezyume, suhbat, kasb tanlash — Gemini ga so‘rang</p>
+    <div class="chat">
+      <div class="chat-log" id="chatLog"></div>
+      <div class="sugg" id="sugg">
+        <button>Rezyume qanday yoziladi?</button>
+        <button>Suhbatga qanday tayyorlanaman?</button>
+        <button>IT sohasini qanday boshlayman?</button>
+      </div>
+      <div class="chat-in"><input id="chatInput" placeholder="Savolingizni yozing..."><button id="chatSend">Yuborish ➤</button></div>
+    </div>
+  </section>
+</main>
+<footer>© 2026 IshTop</footer>
+
+<div class="modal" id="m"><div class="box">
+  <div class="tabs"><button id="t1" data-tab="1">Ro‘yxatdan o‘tish</button><button id="t2" class="ghost" data-tab="2">Kirish</button></div>
+  <div id="p1">
+    <div class="step"><i>1</i><span>Telegram botni oching va <b>Start</b> bosing</span></div>
+    <div class="step"><i>2</i><span>Bot <b>login</b> va <b>parol</b> beradi</span></div>
+    <div class="step"><i>3</i><span>Ularni “Kirish” oynasiga kiriting</span></div>
+    <a class="tg" id="botlink" href="#" target="_blank" rel="noopener">✈️ Telegram botni ochish</a>
+    <button class="full" data-tab="2">Login va parolim bor</button>
+  </div>
+  <div id="p2" style="display:none">
+    <input id="lg" placeholder="Login" autocomplete="username">
+    <input id="pw" type="password" placeholder="Parol" autocomplete="current-password">
+    <div class="msg" id="msg"></div>
+    <button class="full" id="loginBtn">Kirish</button>
+  </div>
+</div></div>
+<div class="toast" id="toast"></div>
+<script src="script.js?v=2"></script>
+</body>
+</html>
