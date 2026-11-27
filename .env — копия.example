@@ -1,0 +1,9 @@
+# Bu faylni ".env" deb nomini o'zgartiring va qiymatlarni to'ldiring
+BOT_TOKEN=BotFather_bergan_token
+BOT_USERNAME=sizning_botingiz_bot
+GEMINI_API_KEY=Google_AI_Studio_dan_olingan_kalit
+GEMINI_MODEL=gemini-2.5-flash
+SECRET_KEY=istalgan_uzun_tasodifiy_matn
+# Admin bo'lish uchun o'z Telegram ID raqamingiz (@userinfobot dan bilib oling)
+ADMIN_ID=123456789
+PORT=5000
